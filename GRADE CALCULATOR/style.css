@@ -1,0 +1,13 @@
+h1 {
+    display: flex;
+    justify-content: center;
+    color: rgb(7, 254, 143);
+}
+
+body {
+    background-image: url("https://img.freepik.com/free-photo/top-view-desk-concept-with-notepad_23-2148604955.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
